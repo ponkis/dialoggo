@@ -127,7 +127,7 @@ jobs:
         run: npm run package
 
       - name: Upload packaged artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dialoggo-${{ needs.prepare.outputs.version }}-${{ runner.os }}
           path: |
